@@ -1,0 +1,18 @@
+JSON
+{
+  "name": "Python Research Environment",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "settings": {
+        "python.testing.pytestEnabled": true,
+        "chat.disableAIFeatures": true
+      }
+    }
+  },
+  "postCreateCommand": "pip install pytest"    
+}
